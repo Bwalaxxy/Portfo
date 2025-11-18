@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ayuba Haruna Bwala — MEAL Consultant & Researcher</title>
+  <meta name="description" content="Ayuba Haruna Bwala — MEAL Consultant | Research & Evaluation Specialist | Data-driven humanitarian analyst">
+  <style>
+    :root{--accent:#0b74de;--muted:#6b7280;--bg:#f7f9fb}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+    .container{max-width:980px;margin:36px auto;padding:28px;background:#fff;border-radius:12px;box-shadow:0 6px 24px rgba(12,15,30,0.06)}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:22px}
+    .title{color:var(--muted);margin-top:6px}
+    .tagline{margin-top:8px;color:var(--accent);font-weight:600}
+    nav{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+    nav a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--accent);border:1px solid rgba(11,116,222,0.12)}
+    section{margin-top:26px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px}
+    .card{background:#fcfdff;padding:18px;border-radius:10px;border:1px solid rgba(15,23,42,0.04)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{padding:6px 10px;border-radius:999px;border:1px solid rgba(15,23,42,0.06);font-size:13px}
+    .projects{display:grid;gap:12px}
+    .project{padding:14px;border-radius:10px;background:#fff;border:1px solid rgba(15,23,42,0.04)}
+    footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px}
+    .contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(15,23,42,0.06);margin-top:8px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+    @media(max-width:880px){.grid{grid-template-columns:1fr} .container{margin:12px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">AH</div>
+      <div>
+        <h1>Ayuba Haruna Bwala</h1>
+        <div class="title">MEAL Consultant | Research & Evaluation Specialist | Data‑Driven Humanitarian Analyst</div>
+        <div class="tagline">Designing rigorous monitoring, evaluation & learning systems that inform better decisions</div>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section id="about" class="card">
+          <h2>About Me</h2>
+          <p>I am <strong>Ayuba Haruna Bwala</strong>, a MEAL (Monitoring, Evaluation, Accountability & Learning) Consultant with experience supporting health transformation, climate & environmental health projects, and multi‑sector humanitarian programmes. I help governments, NGOs and donors design and implement evidence‑based monitoring systems, conduct baseline and endline assessments, and turn complex data into clear, actionable insight.</p>
+
+          <h3 style="margin-top:12px">Professional Summary</h3>
+          <ul>
+            <li>Proven track record delivering baseline/endline studies, evaluations and needs assessments.</li>
+            <li>Experience supporting the Lafiya health transformation programme and other state‑level health systems strengthening initiatives.</li>
+            <li>Skilled in quantitative & qualitative methods, indicator development, sampling, survey design and data visualization.</li>
+          </ul>
+
+          <h3 style="margin-top:12px">Languages, Tools & Skills</h3>
+          <div class="skills">
+            <span class="skill">MEAL Frameworks</span>
+            <span class="skill">Survey Design</span>
+            <span class="skill">Quantitative Analysis (SPSS/Stata/R)</span>
+            <span class="skill">Qualitative Methods</span>
+            <span class="skill">Data Visualization</span>
+            <span class="skill">Indicator Development</span>
+            <span class="skill">Project Evaluations</span>
+            <span class="skill">Excel / Power Query</span>
+          </div>
+        </section>
+
+        <section id="projects">
+          <h2>Selected Projects & Works</h2>
+          <div class="projects">
+            <div class="project">
+              <h4>Lafiya Programme — Health Transformation Support</h4>
+              <p>Provided MEAL technical support for a flexible partnership focused on health system strengthening, policy reform for Universal Health Coverage, and capacity building in targeted states. Delivered monitoring frameworks and contributed to baseline assessments used to guide programme implementation.</p>
+            </div>
+
+            <div class="project">
+              <h4>Baseline & Endline Assessments</h4>
+              <p>Designed and led baseline assessments across multiple LGAs to establish initial values for project indicators, identify gaps and inform programmatic decision‑making. Activities included sampling, tool development, training of enumerators and quality assurance of data collection.</p>
+            </div>
+
+            <div class="project">
+              <h4>Climate & Environmental Health — MEL Support</h4>
+              <p>Delivered monitoring & evaluation inputs to climate and environmental health initiatives: indicator development, routine data systems review, and analysis to support adaptive management.</p>
+            </div>
+
+            <div class="project">
+              <h4>Consultancy Deliverables & Reports</h4>
+              <p>Prepared technical reports, dashboards and presentations summarizing findings and recommendations for government and donor stakeholders. Emphasis on actionable recommendations and clear visualization for non‑technical audiences.</p>
+            </div>
+
+          </div>
+        </section>
+
+        <section id="services" class="card">
+          <h2>Services</h2>
+          <ul>
+            <li><strong>Research & Assessments</strong> — Baseline, endline, KAP & needs assessments.</li>
+            <li><strong>MEL System Design</strong> — Frameworks, indicator matrices, M&E plans.</li>
+            <li><strong>Evaluations</strong> — Midline, final and thematic evaluations.</li>
+            <li><strong>Proposal Development</strong> — Technical writing for funding proposals.</li>
+            <li><strong>Consulting & Capacity Building</strong> — Training, mentoring and coaching of M&E teams.</li>
+          </ul>
+        </section>
+
+        <section id="testimonials">
+          <h2>Testimonials</h2>
+          <div class="project">
+            <p>"Ayuba delivered clear, practical MEL guidance that improved our program's data quality and helped the team make better decisions." — Project Lead</p>
+          </div>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3>Contact</h3>
+          <p><strong>Email:</strong> <a href="mailto:harunabwala911@gmail.com">harunabwala911@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+2348131983772">+234 813 198 3772</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ayuba-haruna-bwala" target="_blank">ayuba-haruna-bwala</a></p>
+          <p><strong>Location:</strong> Nigeria</p>
+
+          <p style="margin-top:12px"><a class="btn" href="#contact">Get in touch</a></p>
+
+          <hr style="margin:14px 0;border:none;border-top:1px solid rgba(15,23,42,0.04)">
+
+          <h4>Quick CV</h4>
+          <p><a href="#" class="btn" style="background:#111827">Download Resume (PDF)</a></p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h4>Availability</h4>
+          <p>Open for consultancy assignments. Short‑term and long‑term engagements considered.</p>
+
+          <h4 style="margin-top:12px">Core Sectors</h4>
+          <div class="skills" style="margin-top:8px">
+            <span class="skill">Health</span>
+            <span class="skill">Humanitarian</span>
+            <span class="skill">Climate</span>
+            <span class="skill">Community Development</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="contact" class="card" style="margin-top:18px">
+      <h2>Contact Form</h2>
+      <p>Send a quick message — the form below will open your email client (mailto) or copy the details into your system.</p>
+      <form class="contact-form" action="mailto:harunabwala911@gmail.com" method="post" enctype="text/plain">
+        <label>Name</label>
+        <input type="text" name="Name" placeholder="Your full name" required>
+        <label>Email</label>
+        <input type="email" name="Email" placeholder="you@example.com" required>
+        <label>Message</label>
+        <textarea name="Message" rows="6" placeholder="How can I help you?" required></textarea>
+        <div style="margin-top:10px"><button class="btn" type="submit">Send Message</button></div>
+      </form>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Ayuba Haruna Bwala — MEAL Consultant. Built with care.</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
